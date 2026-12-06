@@ -25,9 +25,9 @@ I worked across the NestJS API and Expo mobile app for a logistics product.
 
 | Area | What I work with |
 | --- | --- |
-| Full-stack and mobile | TypeScript, Node.js, NestJS, React, Next.js, React Native, Expo, PostgreSQL |
-| Document systems | Rust, WebAssembly, PDF layout and pagination, electronic signing, PAdES |
-| AI in products | OpenAI Responses API, Model Context Protocol, typed tools, human review |
-| Billing and infrastructure | Stripe, StoreKit, Google Play Billing, Docker, CI/CD, monorepos |
+| Full-stack and mobile | <img src="assets/tech-icons/typescript.svg" width="32" height="32" alt="TypeScript"> <img src="assets/tech-icons/nodejs.svg" width="32" height="32" alt="Node.js"> <img src="assets/tech-icons/nestjs.svg" width="32" height="32" alt="NestJS"> <img src="assets/tech-icons/react.svg" width="32" height="32" alt="React"> <img src="assets/tech-icons/nextjs2.svg" width="32" height="32" alt="Next.js"> <img src="assets/tech-icons/react-native.svg" width="32" height="32" alt="React Native"> <img src="assets/tech-icons/expo.svg" width="32" height="32" alt="Expo"> <img src="assets/tech-icons/postgresql.svg" width="32" height="32" alt="PostgreSQL"><br>TypeScript, Node.js, NestJS, React, Next.js, React Native, Expo, PostgreSQL |
+| Document systems | <img src="assets/tech-icons/rust.svg" width="32" height="32" alt="Rust"> <img src="assets/tech-icons/webassembly.svg" width="32" height="32" alt="WebAssembly"><br>Rust, WebAssembly, PDF layout and pagination, electronic signing, PAdES |
+| AI in products | <img src="assets/tech-icons/openai-responses.svg" width="32" height="32" alt="OpenAI Responses API"> <img src="assets/tech-icons/mcp.svg" width="32" height="32" alt="Model Context Protocol"><br>OpenAI Responses API, Model Context Protocol, typed tools, human review |
+| Billing and infrastructure | <img src="assets/tech-icons/stripe.svg" width="32" height="32" alt="Stripe"> <img src="assets/tech-icons/storekit.svg" width="32" height="32" alt="StoreKit"> <img src="assets/tech-icons/google-play-billing.svg" width="32" height="32" alt="Google Play Billing"> <img src="assets/tech-icons/docker.svg" width="32" height="32" alt="Docker"><br>Stripe, StoreKit, Google Play Billing, Docker, CI/CD, monorepos |
 
 I’m a Senior Software Engineer at **Office Puzzle**, where I’ve worked on scheduling, support, and mobile workflows. Previously at **Falabella**, I built and maintained web applications and reduced deployment time by 70% through CI/CD improvements.
